@@ -36,3 +36,23 @@ build/
 
 ### Mac OS ###
 .DS_Store
+
+### Whole IDE folder (also holds workspace.xml) ###
+.idea/
+
+### Build output and binaries ###
+# out/ holds the IntelliJ-built jar; only the launcher is tracked
+/out/**
+!/out/**/
+!/out/artifacts/SaftUtils_jar/Run.bat
+*.jar
+*.class
+
+### Real client data (SAF-T exports, category lists) - LOCAL ONLY ###
+/src/Files/
+
+### Claude Code personal settings ###
+.claude/settings.local.json
+
+### Overhaul template (generic, kept local) ###
+/OVERHAUL-PLAYBOOK.md
